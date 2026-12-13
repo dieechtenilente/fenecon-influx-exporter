@@ -1,1 +1,1 @@
-ghcr.io/dieechtenilente/fenecon-influx-exporter/fenecon-influx-exporter:261206
+ghcr.io/dieechtenilente/fenecon-influx-exporter/fenecon-influx-exporter:261213
